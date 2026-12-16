@@ -6,7 +6,6 @@ I turn complex data into clear, decision-ready insights. My background in softwa
 
 [![Email](https://img.shields.io/badge/Email-chridpin001%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:chridpin001@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-K--error1-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/K-error1)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](#)
 
 ## 👨‍💻 About Me
 
